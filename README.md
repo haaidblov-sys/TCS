@@ -9,7 +9,7 @@ Programming Language
 ```
 
 # TCS+
-## Fast and optimized JavaScript and a JIT
+## Fast, optimized JavaScript and a JIT
 Tcs-2
 Tcs-3
 Tcs-4
